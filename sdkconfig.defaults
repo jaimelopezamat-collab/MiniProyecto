@@ -1,0 +1,27 @@
+# Configuración base SDK para Wi-Fi 6 + TWT + Power Management
+# Estas opciones se aplican automáticamente al compilar
+
+# ---- Wi-Fi 6 (802.11ax) ----
+CONFIG_SOC_WIFI_HE_SUPPORT=y
+CONFIG_ESP_WIFI_ENABLE_WIFI6=y
+
+# ---- Power Management ----
+CONFIG_PM_ENABLE=y
+CONFIG_FREERTOS_USE_TICKLESS_IDLE=y
+CONFIG_ESP_WIFI_STA_DISCONNECTED_PM_ENABLE=y
+
+# ---- Consola UART ----
+CONFIG_ESP_CONSOLE_UART_DEFAULT=y
+CONFIG_ESP_CONSOLE_UART_NUM=0
+
+# ---- Wi-Fi ----
+CONFIG_ESP_WIFI_SOFTAP_SUPPORT=n
+CONFIG_ESP_WIFI_NAN_ENABLE=n
+
+# ---- Log level ----
+CONFIG_LOG_DEFAULT_LEVEL_INFO=y
+CONFIG_LOG_DEFAULT_LEVEL=3
+
+# ---- LWIP ----
+CONFIG_LWIP_IP4_REASSEMBLY=y
+CONFIG_LWIP_IP6_REASSEMBLY=y

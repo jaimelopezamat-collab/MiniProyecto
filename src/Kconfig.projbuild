@@ -1,0 +1,58 @@
+menu "Práctica TWT Configuration"
+
+    config WIFI_SSID
+        string "WiFi SSID"
+        default "WiFi6_Lab"
+        help
+            SSID del Punto de Acceso Wi-Fi 6 del laboratorio.
+
+    config WIFI_PASSWORD
+        string "WiFi Password"
+        default "password123"
+        help
+            Contraseña del AP Wi-Fi 6.
+
+    config UDP_SERVER_IP
+        string "UDP Server IP"
+        default "192.168.1.100"
+        help
+            Dirección IP del PC servidor UDP que recibe la telemetría.
+
+    config UDP_SERVER_PORT
+        int "UDP Server Port"
+        default 5005
+        help
+            Puerto del servidor UDP.
+
+    config TWT_WAKE_INTERVAL_SEC
+        int "TWT Wake Interval (seconds)"
+        default 5
+        help
+            Intervalo entre despertares TWT en segundos.
+
+    config TWT_WAKE_DURATION_MS
+        int "TWT Minimum Wake Duration (ms)"
+        default 20
+        help
+            Duración mínima del despertar TWT en milisegundos.
+
+    config GPIO_MODE_PIN_0
+        int "GPIO Pin for Mode Bit 0"
+        default 4
+        help
+            Pin GPIO para seleccionar modo (bit 0).
+            00=Activo, 01=Modem-sleep, 10=TWT
+
+    config GPIO_MODE_PIN_1
+        int "GPIO Pin for Mode Bit 1"
+        default 5
+        help
+            Pin GPIO para seleccionar modo (bit 1).
+
+    config TELEMETRY_INTERVAL_MS
+        int "Telemetry Send Interval (ms)"
+        default 5000
+        help
+            Intervalo de envío de telemetría en ms.
+
+endmenu

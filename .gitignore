@@ -1,0 +1,15 @@
+# Ignorar archivos de build y configuración local
+.pio/
+.vscode/
+sdkconfig
+sdkconfig.old
+build/
+managed_components/
+dependencies.lock
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Datos de medición generados
+tools/*.csv
