@@ -1,0 +1,42 @@
+menu "Router de la práctica"
+
+    config WIFI_SSID
+        string "Nombre de la red (SSID)"
+        default "TWT_Lab_C6"
+        help
+            Nombre de la red Wi-Fi que crea esta placa. La placa medida
+            (firmware/estacion) y el PC se conectan a ella.
+
+    config WIFI_PASSWORD
+        string "Contraseña (8+ caracteres; vacía = red abierta)"
+        default "practica1234"
+
+    config ROUTER_CHANNEL
+        int "Canal (1-13)"
+        range 1 13
+        default 6
+
+    config ROUTER_DTIM
+        int "Periodo DTIM (en beacons)"
+        range 1 10
+        default 3
+        help
+            Cada cuántos beacons anuncia el router el tráfico guardado.
+            Los modos *_MODEM_DTIM de la estación se despiertan en cada DTIM:
+            DTIM 3 con beacon de 100 TU → cada ~307 ms.
+
+    config ROUTER_BEACON_TU
+        int "Intervalo de beacon (TU, 1 TU = 1,024 ms)"
+        range 100 1000
+        default 100
+
+    config ROUTER_MAX_CLIENTS
+        int "Máximo de clientes"
+        range 1 10
+        default 4
+
+    config STATUS_PORT
+        int "Puerto UDP del estado (lo escucha el panel)"
+        default 5005
+
+endmenu

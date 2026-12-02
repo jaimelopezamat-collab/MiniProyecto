@@ -1,0 +1,68 @@
+menu "Práctica TWT Configuration"
+
+    config WIFI_SSID
+        string "WiFi SSID"
+        default "WiFi6_Lab"
+        help
+            SSID del Punto de Acceso Wi-Fi 6 del laboratorio.
+
+    config WIFI_PASSWORD
+        string "WiFi Password"
+        default "password123"
+        help
+            Contraseña del AP Wi-Fi 6.
+
+    config UDP_SERVER_PORT
+        int "UDP Server Port"
+        default 5005
+        help
+            Puerto UDP del PC que recibe la telemetría. No hace falta la IP
+            del PC: la placa envía por broadcast hasta que el panel le
+            responde "HELLO", y desde entonces se la envía solo a él.
+
+    config CMD_PORT
+        int "UDP Command Port"
+        default 5006
+        help
+            Puerto donde la placa escucha órdenes del PC ("MODE n", "NEXT",
+            "HELLO") para cambiar de modo sin pulsar BOOT.
+
+    config TWT_WAKE_INTERVAL_SEC
+        int "TWT Wake Interval (seconds)"
+        range 1 60
+        default 5
+        help
+            Intervalo entre despertares iTWT en segundos (modo WIFI6_ITWT).
+            Se codifica como mantisa x 2^10 us. Para el barrido del plan
+            usar 1, 2, 5 y 10 s.
+
+    config TWT_WAKE_DURATION_MS
+        int "TWT Minimum Wake Duration (ms)"
+        range 1 65
+        default 20
+        help
+            Duración mínima de la ventana iTWT en ms (unidades de 256 us,
+            máximo 255 x 256 us = 65 ms).
+
+    config EST_AWAKE_MA
+        int "Estimated current while awake (mA)"
+        default 80
+        help
+            Corriente aproximada del chip despierto con la radio escuchando
+            (hoja de datos ESP32-C6, RX ~78 mA). Se usa para estimar la
+            corriente por software.
+
+    config EST_SLEEP_UA
+        int "Estimated current in light-sleep (uA)"
+        default 180
+        help
+            Corriente aproximada del chip en light-sleep (hoja de datos
+            ESP32-C6, ~180 uA).
+
+    config TELEMETRY_INTERVAL_MS
+        int "Telemetry Send Interval (ms)"
+        default 5000
+        help
+            Intervalo de envío de telemetría en ms.
+
+endmenu

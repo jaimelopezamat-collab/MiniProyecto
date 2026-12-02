@@ -1,0 +1,12 @@
+{
+  "numero": "Mini proyecto final",
+  "titulo": "Optimización energética en Wi-Fi 6 mediante Target Wake Time (TWT)",
+  "asignatura": "Comunicaciones Industriales",
+  "universidad": "Universidad Pontificia Comillas · ICAI",
+  "grupo": "[Grupo de laboratorio]",
+  "autores": ["[Nombre y apellidos 1]", "[Nombre y apellidos 2]"],
+  "profesor": "[Profesor/a]",
+  "fecha": "[Fecha de realización, p. ej. 28 de noviembre de 2026]",
+  "router_caso_a": "[Modelo del router Wi-Fi usado en el caso A, p. ej. Livebox 7]",
+  "bateria_mah": 2000
+}

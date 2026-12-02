@@ -1,0 +1,7 @@
+pySerial 3.5 — https://github.com/pyserial/pyserial
+Copyright (c) 2001-2020 Chris Liechti <cliechti@gmx.net>
+All Rights Reserved.
+
+Distribuido bajo licencia BSD de 3 cláusulas (texto original en el repositorio
+https://github.com/pyserial/pyserial/blob/master/LICENSE.txt). Se incluye una
+copia sin modificar del paquete para que el panel funcione sin instalar nada.

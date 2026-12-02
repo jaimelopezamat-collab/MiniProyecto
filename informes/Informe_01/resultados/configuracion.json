@@ -1,0 +1,67 @@
+{
+ "creado": "2026-11-28T20:41:55",
+ "wifi_ssid": "TWT_Lab_C6",
+ "placa_medida": {
+  "puerto": "COM7",
+  "id": "F0:F5:BD:0A:23:38"
+ },
+ "placa_router": {
+  "puerto": "COM4",
+  "id": "58:8C:81:30:45:B0"
+ },
+ "router_placa_estado": {
+  "device": "ROUTER",
+  "ssid": "TWT_Lab_C6",
+  "channel": 6,
+  "dtim": 3,
+  "beacon_tu": 100,
+  "ax": true,
+  "uptime_ms": 1300330,
+  "ip": "192.168.4.1"
+ },
+ "twt_intervalo_s": 5,
+ "twt_ventana_ms": 20,
+ "telemetria_intervalo_ms": 5000,
+ "modelo_i_despierta_ma": 80,
+ "modelo_i_sueno_ua": 180,
+ "parametros_medida": {
+  "pings_por_modo": 50,
+  "espera_max_entre_pings_s": 5.0,
+  "estabilizacion_s": 30,
+  "timeout_ping_s": 10,
+  "pide_lectura_medidor": true
+ },
+ "intentos": [
+  {
+   "id": 1,
+   "red": "Wi-Fi normal",
+   "caso": "A",
+   "ssid": "Livebox7-9249",
+   "inicio": "2026-11-28T19:50:23",
+   "modos": 5
+  },
+  {
+   "id": 2,
+   "red": "placa router",
+   "caso": "B",
+   "ssid": "TWT_Lab_C6",
+   "inicio": "2026-11-28T20:24:34",
+   "modos": 5
+  }
+ ],
+ "ultima_telemetria": {
+  "device": "ESP32-C6",
+  "seq": 40,
+  "mode": "WIFI6_ITWT",
+  "phy": "HE20",
+  "twt_active": false,
+  "uptime_ms": 210631,
+  "heap_free": 293384,
+  "rssi": -62,
+  "awake_pct": 6.88,
+  "wakeups_s": 5.61,
+  "est_ma": 5.67,
+  "dst": "u",
+  "ip": "192.168.4.3"
+ }
+}

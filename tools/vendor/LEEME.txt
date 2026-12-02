@@ -1,0 +1,9 @@
+Librerías de terceros incluidas para que tools/panel.py funcione sin instalar nada:
+
+  sv_ttk/   Sun Valley ttk theme 2.6.1 (tema visual estilo Windows 11) — licencia MIT
+            https://github.com/rdbende/Sun-Valley-ttk-theme
+  serial/   pySerial 3.5 (leer el registro de las placas por USB) — licencia BSD
+            https://github.com/pyserial/pyserial
+
+Son copias sin modificar. Si están instaladas en el sistema, el panel usa estas igualmente.
+Lo único necesario es Python 3 (y PlatformIO solo para grabar las placas).

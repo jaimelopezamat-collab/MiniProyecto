@@ -1,15 +1,21 @@
-# Ignorar archivos de build y configuración local
+# Compilación (se regenera)
 .pio/
-.vscode/
-sdkconfig
-sdkconfig.old
 build/
 managed_components/
 dependencies.lock
+__pycache__/
 
-# Archivos del sistema
+# sdkconfig.<entorno> guarda la contraseña del Wi-Fi: no subirlo
+sdkconfig
+sdkconfig.old
+sdkconfig.*
+!sdkconfig.defaults
+
+# Datos locales del panel
+tools/.medidas/
+tools/.puertos_placas.json
+
+# Sistema
+.vscode/
 .DS_Store
 Thumbs.db
-
-# Datos de medición generados
-tools/*.csv

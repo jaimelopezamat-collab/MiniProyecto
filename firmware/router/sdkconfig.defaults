@@ -1,0 +1,15 @@
+# Placa ROUTER: punto de acceso siempre despierto (sin ahorro de energía)
+
+# ---- Flash y particiones (ESP32-C6-DevKitM-1: 4 MB) ----
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+CONFIG_PARTITION_TABLE_SINGLE_APP_LARGE=y
+
+# ---- Consola ----
+CONFIG_ESP_CONSOLE_UART_DEFAULT=y
+CONFIG_LOG_DEFAULT_LEVEL_INFO=y
+
+# ---- Wi-Fi: solo modo AP ----
+CONFIG_ESP_WIFI_SOFTAP_SUPPORT=y
+
+# Pila de la tarea de eventos del sistema (los manejadores de Wi-Fi corren ahí)
+CONFIG_ESP_SYSTEM_EVENT_TASK_STACK_SIZE=4096

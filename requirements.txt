@@ -1,0 +1,6 @@
+# Para ABRIR el panel no hace falta instalar nada: pyserial y el tema visual
+# (sv-ttk) van incluidos en tools/vendor. Solo se necesita Python 3.
+#
+# Para GRABAR las placas hace falta además PlatformIO:
+#   python -m pip install -r requirements.txt
+platformio

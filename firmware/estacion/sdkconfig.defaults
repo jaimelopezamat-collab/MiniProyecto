@@ -1,14 +1,20 @@
 # Configuración base SDK para Wi-Fi 6 + TWT + Power Management
 # Estas opciones se aplican automáticamente al compilar
 
+# ---- Flash y particiones (ESP32-C6-DevKitM-1: 4 MB) ----
+CONFIG_ESPTOOLPY_FLASHSIZE_4MB=y
+CONFIG_PARTITION_TABLE_SINGLE_APP_LARGE=y
+
 # ---- Wi-Fi 6 (802.11ax) ----
-CONFIG_SOC_WIFI_HE_SUPPORT=y
-CONFIG_ESP_WIFI_ENABLE_WIFI6=y
+# El ESP32-C6 soporta 802.11ax de serie; el firmware lo activa con
+# esp_wifi_set_protocol() en los modos WIFI6_*.
 
 # ---- Power Management ----
 CONFIG_PM_ENABLE=y
 CONFIG_FREERTOS_USE_TICKLESS_IDLE=y
 CONFIG_ESP_WIFI_STA_DISCONNECTED_PM_ENABLE=y
+# Aviso en cada salida de light-sleep → estimación de corriente por software
+CONFIG_PM_LIGHT_SLEEP_CALLBACKS=y
 
 # ---- Consola UART ----
 CONFIG_ESP_CONSOLE_UART_DEFAULT=y
@@ -25,3 +31,6 @@ CONFIG_LOG_DEFAULT_LEVEL=3
 # ---- LWIP ----
 CONFIG_LWIP_IP4_REASSEMBLY=y
 CONFIG_LWIP_IP6_REASSEMBLY=y
+
+# Pila de la tarea de eventos del sistema (los manejadores de Wi-Fi corren ahí)
+CONFIG_ESP_SYSTEM_EVENT_TASK_STACK_SIZE=4096
